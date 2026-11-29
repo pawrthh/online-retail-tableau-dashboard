@@ -26,7 +26,7 @@ An interactive business intelligence dashboard built in Tableau Public using the
 
 ## Dashboard
 
-[View the Tableau Public dashboard](https://public.tableau.com:9443/views/RetailInsightsDashboard_17959843203840/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+[View the Tableau Public dashboard] (https://public.tableau.com:9443/views/RetailInsightsDashboard_17959843203840/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 ## Findings
 
